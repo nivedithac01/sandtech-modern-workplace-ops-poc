@@ -1,0 +1,4 @@
+# Modern Workplace Automation Suite — Sand Tech Holdings POC
+# No third-party dependencies required (stdlib only: argparse, csv, json, pathlib, datetime)
+# For testing:
+pytest>=7.0
